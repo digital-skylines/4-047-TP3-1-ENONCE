@@ -1,0 +1,84 @@
+/* Réservation de salles : styles communs (mobile first) */
+
+:root {
+    --primary: #2b59c3;
+    --red: #c92a3a;
+    --yellow: #e8a400;
+    --border: #dfe1e6;
+    --muted: #5e6675;
+    --bg: #f4f5f7;
+    --text: #1f2430;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+    color: var(--text);
+    background: var(--bg);
+}
+
+h1,
+h2,
+h3 {
+    margin: 0 0 0.75rem;
+    line-height: 1.25;
+}
+
+a {
+    color: var(--primary);
+}
+
+.page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn--light {
+    background: #fff;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+input,
+select {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+    font: inherit;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.error {
+    color: var(--red);
+    font-weight: 600;
+}
+
+@media (min-width: 640px) {
+    .page {
+        padding: 2rem;
+    }
+}
